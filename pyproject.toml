@@ -1,0 +1,10 @@
+[project]
+name = "label-balance-audit"
+version = "0.1.0"
+description = "Audit JSONL labels for rare classes and conflicting duplicates."
+requires-python = ">=3.11"
+authors = [{ name = "Mateusz Lewandowski" }]
+dependencies = []
+
+[project.scripts]
+labelaudit = "labelaudit:main"
